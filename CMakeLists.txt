@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 23)
 
 add_executable(advent_of_code_2025 main.cpp
         day1.cpp
-        day1.h)
+        day1.h
+        day2.cpp
+        day2.h)
